@@ -1,0 +1,28 @@
+file = open("bucket-list.txt", "w")
+file.write("1. Visit the Eiffel Tower\n")
+file.write("2. Go skydiving\n")
+file.write("3. Learn to play the guitar\n")
+file.close()
+print("Bucket list saved to bucket-list.txt")
+
+file = open("bucket-list.txt", "r")
+content = file.read()
+print("\n=== Bucket List ===")
+print(content)
+file.close()
+
+file = open("bucket-list.txt", "r")
+lines = file.readlines()
+print(f"you have {len(lines)} items in your bucket list.")
+file.close()
+
+file = open("bucket-list.txt", "a")
+file.write("4. Take a road trip across the country\n")
+file.write("5. Learn a new language\n")
+file.close()
+print("\n2 more items added to your bucket list.")
+
+file = open("bucket-list.txt", "r")
+print("\n=== Updated Bucket List ===")
+print(file.read())
+file.close()
